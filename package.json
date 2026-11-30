@@ -20,8 +20,8 @@
     "loc": "bun scripts/loc-count.mjs"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.10.2",
-    "@biomejs/biome": "^2.6.8",
+    "@axe-core/playwright": "^4.14.1",
+    "@biomejs/biome": "^2.6.9",
     "@playwright/test": "^1.65.1",
     "turbo": "^2.11.13",
     "typescript": "5.9.3",
